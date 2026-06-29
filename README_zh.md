@@ -10,7 +10,7 @@
 ## ⚡ 一键安装
 
 ```powershell
-git clone https://github.com/Nnyy/claude-code-notify-win.git
+git clone https://github.com/Nnyyyyy/claude-code-notify-win.git
 cd claude-code-notify-win
 powershell -ExecutionPolicy Bypass -File install.ps1
 ```

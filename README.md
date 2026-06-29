@@ -10,7 +10,7 @@ Desktop toast notifications for Claude Code — get alerted when Claude needs yo
 ## ⚡ One-Click Install
 
 ```powershell
-git clone https://github.com/Nnyy/claude-code-notify-win.git
+git clone https://github.com/Nnyyyyy/claude-code-notify-win.git
 cd claude-code-notify-win
 powershell -ExecutionPolicy Bypass -File install.ps1
 ```
