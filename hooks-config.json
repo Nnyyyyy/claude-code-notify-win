@@ -1,0 +1,46 @@
+{
+  "_comment": "Add these hooks to your existing ~/.claude/settings.json. Make sure 'notify.ps1' is in ~/.claude/",
+  "hooks": {
+    "PermissionRequest": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -ExecutionPolicy Bypass -File \"%USERPROFILE%/.claude/notify.ps1\" -eventType \"permission_prompt\""
+          }
+        ]
+      }
+    ],
+    "Notification": [
+      {
+        "matcher": "permission_prompt|elicitation_dialog",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -ExecutionPolicy Bypass -File \"%USERPROFILE%/.claude/notify.ps1\" -eventType \"permission_prompt\""
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -ExecutionPolicy Bypass -File \"%USERPROFILE%/.claude/notify.ps1\" -eventType \"stop\""
+          }
+        ]
+      }
+    ],
+    "StopFailure": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -ExecutionPolicy Bypass -File \"%USERPROFILE%/.claude/notify.ps1\" -eventType \"error\""
+          }
+        ]
+      }
+    ]
+  }
+}
